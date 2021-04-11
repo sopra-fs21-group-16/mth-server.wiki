@@ -9,7 +9,9 @@ This wiki page contains helpful information regarding the use of JPA Hibernate.
 
 # Annotations
 ## `@ElementCollection` & `@CollectionTable`
-Just as we are using Annotations for **entities**, e.g. `@OneToMany`,`@ManyToMany`, there also exists an Annotation to map more **primitive data types**/Embeddables: `@ElementCollection` maps an object to many primitive types (one-to-many relationship). The `@CollectionTable` annotation is then used to define the table name and the key name, where the primitive types / Embeddables are stored.
+Just as we are using Annotations for **entities**, e.g. `@OneToMany`,`@ManyToMany`, there also exists an Annotation to map **Basic data types** (e.g. Collection of Strings)/Embeddables: 
+
+`@ElementCollection` maps an object to many Basic types / Embeddables (one-to-many relationship). The `@CollectionTable` annotation is then used to define the table name and the key name, where the Basic types / Embeddables are stored.
 
 - Code Example from [`UserInterests.java`](https://github.com/sopra-fs21-group-16/mth-server/blob/a599abc7bc37694891a22f44acc01cc267dc0441/src/main/java/ch/uzh/ifi/hase/soprafs21/entities/UserInterests.java#L34) 
 ```java
