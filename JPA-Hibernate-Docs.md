@@ -3,7 +3,7 @@ This wiki page contains helpful information regarding the use of JPA Hibernate.
 # General
 ## What is JPA? What is Hibernate? What is JPA Hibernate?
 
-`JPA` is the Java Persistence API, providing an interface for storing Java objects persistently. However, `JPA` only is a specification: You can annotate classes as much as you want, but nothing will happen since there is no implementation of handling these Annotations. 
+`JPA` is the Java Persistence API, providing an interface for storing Java objects persistently. However, `JPA` only is a specification: You can annotate classes as much as you want, but nothing will happen since there is no implementation to handle these Annotations. 
 
 `Hibernate` provides such an implementation of `JPA`, namely `Hibernate JPA`. It does the under-the-hood work (= JPA provider), connecting the JPA API (e.g. our @Annotations) with the SQL-Database. [Stackoverflow "JPA vs. Hibernate"](https://stackoverflow.com/questions/9881611/whats-the-difference-between-jpa-and-hibernate)
 
