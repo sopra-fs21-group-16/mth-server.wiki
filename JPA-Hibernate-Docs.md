@@ -1,4 +1,4 @@
-This wiki page contains helpful information regarding the use of JPA Hibernate.
+This wiki page contains helpful information regarding the use of Hibernate JPA.
 
 # General
 ## What is JPA? What is Hibernate? What is JPA Hibernate?
